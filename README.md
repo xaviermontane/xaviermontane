@@ -1,23 +1,23 @@
-
 ```python
-class WhoAmI:
-    user = 'Xavier Montane'
-    alias = 'f0rty'                          ⣧⣿⣾⣿⣿⣿⣿⢿⡿⡋⢣⢩⣷⢧⣿⣹⣈⢮⡄⣹⡆⠹⣷⢿⣿⣿⣿⣿⡀⠀
-    hobbies = [                              ⣿⣿⣿⣿⢿⢻⣥⠩⠳⡱⠀⣆⣿⠀⠞⠓⣩⣽⠷⢶⣷⣶⣿⣼⡞⢻⣿⣿⣿⡄
-    'Boxing',                                ⣿⣿⠟⠁⠈⣿⡟⢴⡀⠕⠋⠁⠀⠀⠀⣞⡟⢫⣭⣶⣦⡂⠙⢻⣷⣿⣿⣿⣿⣿
-    'Reading',                               ⣿⢿⡂⢀⡰⣻⡌⠊⠀⠀⠀⠀⠀⠀⠀⠘⠈⣿⡉⢀⡽⠿⠃⢸⢎⣿⣿⣿⣿⣿
-    'Lockpicking',                           ⣟⡆⢹⠾⣫⣶⡴⢦⠀⠀⠀⠀⠀⠀⠀⠀⠀⠹⠛⠂⢩⠛⡭⠥⠷⠽⢿⣿⣷⣿
-    '3D Modeling'                            ⣞⢞⢋⣾⣟⣍⣴⡦⡅⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⢻⣿⠶⡶⠒⢋⣻⣿
-    ]                                        ⣟⣮⣿⡏⣞⡟⠃⢼⣿⠄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠛⠛⣿⠟⣩⣷
-                                             ⣇⢴⣿⠀⠻⡿⡮⠞⠁⠀⠀⠀⠀⠀⠀⠀⠀⢀⠄⣦⣄⠀⠀⠀⠀⣶⣷⣾⣿⣿
-    def getCity(self):                       ⣯⣿⡛⠓⡄⡎⠐⠀⠀⠀⠀⠀⠀⠀⣠⣂⣡⣴⠞⠒⠿⡇⠀⠀⠀⠰⠙⡟⢒⣰
-        return 'Toronto, Canada'             ⣿⣿⣏⠓⠈⠈⢀⡀⠀⠀⠀⠀⠀⢰⣯⠊⠁⠀⠀⠀⠠⠁⠀⠀⢠⣧⣤⣟⡽⠁
-                                             ⣈⠻⣟⣯⣦⠴⣷⠏⠀⣠⢶⡄⠀⠀⠣⡄⡀⣀⡀⠔⠁⠀⠀⢠⠛⠛⠻⠿⠀
-    def ambitions(self):                     ⣿⣿⣿⣿⣀⣴⣿⣢⠔⠉⣹⣯⡆⠀⠀⢹⠀⠀⠈⠃⠀⠀⡐⣹⣵⣤⡄⠃⠀
-        LearnJapanese()                      ⡿⠟⣿⣿⣟⠀⣰⣷⣥⢾⠁⢸⢳⣦⠤⠤⠄⠀⠀⢠⣤⣾⣽⠟⡠⣵⢩⠂⠀
-        FinishHomelab()                      ⢹⣿⠫⠎⠹⡿⢣⣿⣶⠮⠞⠛⠒⠒⠂⠒⠚⠛⠛⠻⠿⠮⠥⠴⠶⠜⠀
-        WorkInfosec()                      
-        # Assume 10 more awesome
-        # ambitions LOL                   
-```
+class f0rty:
+    name = "Xavier Montane"
+    location = "Toronto, CA"
 
+    interests = [
+        "infosec",
+        "systems",
+        "philosophy",
+        "exercise",
+        "art",
+    ]
+
+    pursuits = [
+        "homelabbing",
+        "reverse engineering",
+        "offensive security",
+        "languages",
+    ]
+
+    def build(self):
+        return NotImplemented
+```
